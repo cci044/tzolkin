@@ -6,7 +6,7 @@ https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea
 #EXTINF:-1 tvg-id="Willax" tvg-name="Willax" tvg-logo="https://peru.mom-gmr.org/uploads/tx_lfrogmom/media/2015-205_import.png" group-title="Nacional",Willax
 http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="America" tvg-name="America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cf/Logo_Am%C3%A9rica_Televisi%C3%B3n.png" group-title="Nacional", America
-https://tr-netcdn.bitel.com.pe/netcdn-live-1/manifest/america/master_clean_source.m3u8?timestamp=1795542063&wmkid=0&token=d1ac58d8f41d1cbff355f147745ae2a5&manifestfilter=video_bitrate:1-4000000&uid=9302244
+https://live-evg23.tv360.bitel.com.pe/G58PL0ewqN_xxYlp2-rRcQ/1796246889/manifest/america/playlist_clean_source_1080p3Mb.m3u8
 #EXTINF:-1 tvg-id="Atv" tvg-name="Atv" tvg-logo="https://seeklogo.com/images/A/atv-peru-logo-E0FD3BBF05-seeklogo.com.png" group-title="Nacional",Atv
 https://d3maahxnlwswgp.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="Atv+" tvg-name="Atv+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/ATV%2B_%28Peru%29_-_2018_logo.png" group-title="Nacional",Atv+
